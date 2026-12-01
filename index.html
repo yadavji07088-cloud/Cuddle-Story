@@ -1,0 +1,493 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuddle Story | Kids Fashion & Toys</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+font-family:'Nunito',sans-serif;
+background:#fffaf6;
+color:#493b40;
+}
+
+:root{
+--pink:#f5b7c8;
+--rose:#e987a5;
+--cream:#fff1e9;
+--brown:#59434a;
+--green:#a9cbb5;
+}
+
+header{
+padding:17px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#fff;
+position:sticky;
+top:0;
+z-index:99;
+box-shadow:0 2px 15px #0000000a;
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+font-size:26px;
+color:#d77c9b;
+font-weight:800;
+}
+
+.logo span{color:#70525c}
+
+nav{
+display:flex;
+gap:22px;
+}
+
+nav a{
+text-decoration:none;
+color:#59434a;
+font-weight:700;
+font-size:14px;
+}
+
+nav a:hover{color:#df83a0}
+
+.hero{
+min-height:550px;
+display:flex;
+align-items:center;
+padding:65px 8%;
+background:linear-gradient(120deg,#fff0e9,#fce1e9,#f5e8d9);
+}
+
+.hero-content{max-width:650px}
+
+.hero small{
+background:white;
+padding:9px 18px;
+border-radius:30px;
+color:#d47796;
+font-weight:800;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:clamp(40px,6vw,68px);
+line-height:1.15;
+margin:28px 0;
+color:#59434a;
+}
+
+.hero h1 span{color:#df829e}
+
+.hero p{
+font-size:17px;
+line-height:1.9;
+color:#79636a;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 25px;
+background:#df8ba6;
+color:white;
+border-radius:30px;
+text-decoration:none;
+font-weight:800;
+margin:5px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#c96c8c;
+transform:translateY(-3px);
+}
+
+.btn-outline{
+background:white;
+color:#c96c8c;
+}
+
+section{padding:75px 7%}
+
+.heading{
+text-align:center;
+margin-bottom:40px;
+}
+
+.heading small{
+color:#d47b98;
+letter-spacing:3px;
+font-weight:900;
+}
+
+.heading h2{
+font-family:'Playfair Display',serif;
+font-size:38px;
+margin:12px 0;
+}
+
+.heading p{color:#8d777e}
+
+.category-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.category{
+background:white;
+padding:15px;
+border-radius:16px;
+text-align:center;
+box-shadow:0 5px 20px #00000009;
+}
+
+.category img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:12px;
+}
+
+.category h3{
+margin:15px 0 8px;
+color:#bc718c;
+}
+
+.category p{
+font-size:13px;
+color:#8d777e;
+}
+
+.gallery{background:#fff1e9}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:17px;
+}
+
+.gallery-item{
+background:white;
+border-radius:13px;
+overflow:hidden;
+box-shadow:0 5px 20px #00000008;
+}
+
+.gallery-item img{
+width:100%;
+height:190px;
+object-fit:cover;
+display:block;
+}
+
+.gallery-item p{
+padding:13px;
+font-weight:800;
+text-align:center;
+color:#b96c88;
+}
+
+.about{
+text-align:center;
+max-width:850px;
+margin:auto;
+}
+
+.about p{
+font-size:16px;
+line-height:2;
+color:#806b72;
+}
+
+.contact{
+background:#fce8ed;
+text-align:center;
+}
+
+.contact-box{
+max-width:600px;
+margin:auto;
+background:white;
+padding:35px 20px;
+border-radius:20px;
+box-shadow:0 10px 30px #00000008;
+}
+
+.contact-box h3{
+font-family:'Playfair Display',serif;
+font-size:28px;
+color:#c97592;
+margin-bottom:20px;
+}
+
+.contact-box p{
+margin:14px 0;
+color:#705b62;
+font-weight:700;
+}
+
+footer{
+padding:35px 15px;
+text-align:center;
+background:#59434a;
+color:white;
+}
+
+footer h3{
+font-family:'Playfair Display',serif;
+font-size:25px;
+margin-bottom:10px;
+}
+
+footer p{font-size:13px;line-height:2}
+
+.whatsapp{
+position:fixed;
+right:18px;
+bottom:20px;
+background:#20bd68;
+color:white;
+text-decoration:none;
+padding:15px 20px;
+border-radius:40px;
+font-weight:900;
+z-index:100;
+box-shadow:0 5px 20px #20bd6860;
+}
+
+@media(max-width:800px){
+.category-grid{grid-template-columns:repeat(2,1fr)}
+.gallery-grid{grid-template-columns:repeat(2,1fr)}
+header{padding:15px 4%}
+nav{gap:10px}
+nav a{font-size:11px}
+.logo{font-size:21px}
+}
+
+@media(max-width:450px){
+.hero{min-height:450px}
+section{padding:55px 5%}
+.heading h2{font-size:30px}
+.gallery-item img{height:150px}
+.category img{height:155px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Cuddle <span>Story ♡</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+
+<div class="hero" id="home">
+<div class="hero-content">
+
+<small>♡ LITTLE THINGS, BIG HAPPINESS ♡</small>
+
+<h1>
+Where Little<br>
+Dreams Come <span>True!</span>
+</h1>
+
+<p>
+Discover adorable kids fashion, beautiful toys,
+soft teddy bears and wonderful things for little ones.
+</p>
+
+<a class="btn" href="#categories">Explore Collection</a>
+
+<a class="btn btn-outline"
+href="https://wa.me/919773745596">
+WhatsApp Us
+</a>
+
+</div>
+</div>
+
+<!-- CATEGORIES -->
+
+<section id="categories">
+
+<div class="heading">
+<small>OUR COLLECTION</small>
+<h2>Explore Our World ♡</h2>
+<p>Little treasures for little stars.</p>
+</div>
+
+<div class="category-grid">
+
+<div class="category">
+<img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=600" alt="Kids fashion">
+<h3>Kids Fashion</h3>
+<p>Adorable little outfits</p>
+</div>
+
+<div class="category">
+<img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=600" alt="Toys">
+<h3>Toys & Games</h3>
+<p>Fun for every little one</p>
+</div>
+
+<div class="category">
+<img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=600" alt="Plush toys">
+<h3>Soft Toys</h3>
+<p>Hugs and happiness</p>
+</div>
+
+<div class="category">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600" alt="Kids furniture">
+<h3>Kids Furniture</h3>
+<p>Beautiful little spaces</p>
+</div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+<div class="heading">
+<small>PHOTO COLLECTION</small>
+<h2>Our Little Gallery ♡</h2>
+<p>Explore 30 sample photos of kids fashion and toys.</p>
+</div>
+
+<div class="gallery-grid" id="galleryGrid"></div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section>
+<div class="about">
+<div class="heading">
+<small>OUR STORY</small>
+<h2>Welcome to Cuddle Story</h2>
+</div>
+
+<p>
+A beautiful destination for little ones and their families.
+Explore adorable kids clothing, enchanting toys,
+plush companions and charming furniture.
+Come discover a world full of childhood magic!
+</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="heading">
+<small>LET'S CONNECT</small>
+<h2>Visit Our Store ♡</h2>
+</div>
+
+<div class="contact-box">
+
+<h3>Cuddle Story</h3>
+
+<p>📍 DSS 22, HUDA Market, Sector 46, Gurugram</p>
+
+<p>📞 +91 97737 45596</p>
+
+<a class="btn" href="https://wa.me/919773745596">
+Chat on WhatsApp
+</a>
+
+<a class="btn btn-outline"
+href="https://www.google.com/maps/search/?api=1&query=Cuddle+Story+DSS+22+HUDA+Market+Sector+46+Gurugram">
+Get Directions
+</a>
+
+</div>
+</section>
+
+<footer>
+<h3>Cuddle Story ♡</h3>
+<p>Little Dreams. Endless Smiles.</p>
+<p>Sector 46, Gurugram, Haryana</p>
+<p>© 2026 Cuddle Story. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919773745596">
+💬 WhatsApp
+</a>
+
+<script>
+const photos = [
+"photo-1519238263530-99bdd11df2ea",
+"photo-1503919005314-30d93d07d823",
+"photo-1519457431-44ccd64a579b",
+"photo-1516627145497-ae6968895b74",
+"photo-1514090458221-65bb69cf63e6",
+"photo-1503919005314-30d93d07d823",
+"photo-1519238263530-99bdd11df2ea",
+"photo-1516627145497-ae6968895b74",
+"photo-1519457431-44ccd64a579b",
+"photo-1505693416388-ac5ce068fe85",
+"photo-1559454403-b8fb88521f11",
+"photo-1519238263530-99bdd11df2ea",
+"photo-1503919005314-30d93d07d823",
+"photo-1516627145497-ae6968895b74",
+"photo-1519457431-44ccd64a579b",
+"photo-1505693416388-ac5ce068fe85",
+"photo-1559454403-b8fb88521f11",
+"photo-1519238263530-99bdd11df2ea",
+"photo-1503919005314-30d93d07d823",
+"photo-1516627145497-ae6968895b74",
+"photo-1519457431-44ccd64a579b",
+"photo-1505693416388-ac5ce068fe85",
+"photo-1559454403-b8fb88521f11",
+"photo-1519238263530-99bdd11df2ea",
+"photo-1503919005314-30d93d07d823",
+"photo-1516627145497-ae6968895b74",
+"photo-1519457431-44ccd64a579b",
+"photo-1505693416388-ac5ce068fe85",
+"photo-1559454403-b8fb88521f11",
+"photo-1519238263530-99bdd11df2ea"
+];
+
+const grid=document.getElementById("galleryGrid");
+
+photos.forEach((photo,i)=>{
+const card=document.createElement("div");
+card.className="gallery-item";
+
+const img=document.createElement("img");
+img.src="https://images.unsplash.com/"+photo+"?auto=format&fit=crop&w=600&q=80";
+img.alt="Cuddle Story sample gallery "+(i+1);
+img.loading="lazy";
+
+const caption=document.createElement("p");
+caption.textContent="Little Collection "+(i+1);
+
+card.append(img,caption);
+grid.appendChild(card);
+});
+</script>
+
+</body>
+</html>
